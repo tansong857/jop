@@ -1,0 +1,6 @@
+[build]
+  publish = "."  # 当前目录就是静态文件
+
+[[edge_functions]]
+  path = "/*"
+  function = "redirect"
